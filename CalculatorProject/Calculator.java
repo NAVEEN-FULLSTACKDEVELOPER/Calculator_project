@@ -7,9 +7,11 @@ public class Calculator {
 
         System.out.println("Addition: " + (a + b));
         System.out.println("Subtraction: " + (a - b));
-
-        // Newly added functionalities
         System.out.println("Multiplication: " + (a * b));
         System.out.println("Division: " + (a / b));
+
+        // Newly added functionalities
+        System.out.println("Modulus: " + (a % b));
+        System.out.println("Square: " + (a * a));
     }
 }
